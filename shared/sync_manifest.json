@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "skills": [
+    "research-os",
+    "paper-writing-os",
+    "scientific-figure-studio"
+  ],
+  "files": {
+    "assets/figure_reconciliation.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/figure_research_question_evidence.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/figure_spec.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/metric_registry.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/reproducibility_level_manifest.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/review_run_log.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/reviewer_issue_ledger.template.json": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "references/publisher_artwork_source_profiles.md": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "references/reproducibility_and_statistics_gates.md": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "references/review_revision_prisma_protocol.md": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "references/reviewer_failure_evidence_library.md": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "references/scientific_visualization_designer.md": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "references/theory_numeric_redteam.md": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/audit_figure_release.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/audit_metric_registry.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/audit_research_evidence.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/audit_results_reconciliation.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/audit_reviewer_issue_ledger.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/publication_figure.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "scripts/test_scientific_research_tools.py": [
+      "research-os",
+      "paper-writing-os"
+    ],
+    "assets/figure-manifest-template.json": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "assets/research-handoff-template.json": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_MANIFEST.md": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/HANDOFF.md": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/shared_contract.md": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "scripts/audit_contract.py": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "scripts/validate_figure_manifest.py": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "scripts/validate_handoff.py": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "tests/test_contract.py": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "tests/test_validate_figure_manifest.py": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "tests/test_validate_handoff.py": [
+      "research-os",
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "assets/figure-caption-template.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "assets/figure-plotting-dictionary.csv": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "assets/figure-spec-template.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "assets/figure-storyboard-template.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURES.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_CAPTIONS_EXPORT.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_CASE_STUDIES.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_DOMAIN_PATTERNS.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_IMPLEMENTATION.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_PLOT_ATLAS.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_REVIEW_RUBRIC.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_SCHEMATICS.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_STATS_ETHICS.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_STORYBOARD.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "references/FIGURE_VISUAL_SYSTEM.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "scripts/inspect_figure_files.py": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "scripts/make_scientific_figure.py": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "tests/FIGURE_SCENARIOS.md": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "tests/test_inspect_figure_files.py": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ],
+    "tests/test_make_scientific_figure.py": [
+      "paper-writing-os",
+      "scientific-figure-studio"
+    ]
+  }
+}

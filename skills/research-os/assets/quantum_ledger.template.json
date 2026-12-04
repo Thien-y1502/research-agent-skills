@@ -1,0 +1,67 @@
+{
+  "quantum_track": "classical-data-qml",
+  "evidence_level": "E1_SIMULATION",
+  "advantage_claim": false,
+  "advantage_type": null,
+  "quality_target": "TARGET QUALITY/PRECISION",
+  "task": "TASK",
+  "data_type": "CLASSICAL_OR_QUANTUM",
+  "access_model": {
+    "input_access": "classical_samples",
+    "state_copies": null,
+    "oracle_access": false,
+    "quantum_memory": false,
+    "coherent_access": false,
+    "access_assumptions": []
+  },
+  "encoding_state_preparation": {
+    "encoding": "ENCODING",
+    "state_preparation_method": "STATE_PREP",
+    "preprocessing": "PREPROCESSING",
+    "loading_cost_included": true,
+    "unrealistic_oracle_or_qram_assumptions": []
+  },
+  "resources": {
+    "physical_qubits": 8,
+    "logical_qubits": null,
+    "circuit_depth": 24,
+    "two_qubit_gates": 48,
+    "parameters": 32,
+    "shots_per_observable": 1000,
+    "total_shots": 10000,
+    "measurement_bases": 2,
+    "noise_model": "IDEAL_SIMULATOR_EXAMPLE_REPLACE_FOR_REAL_PROJECT",
+    "mitigation": null,
+    "qec": null,
+    "backend": "simulator-or-hardware",
+    "backend_date": null,
+    "transpilation": "EXAMPLE_LEVEL_1_REPLACE_FOR_REAL_PROJECT",
+    "gradient_method": "parameter_shift",
+    "gradient_variance_diagnostics": "REQUIRED_FOR_VARIATIONAL_QML",
+    "quantum_calls": 320
+  },
+  "cost_components": {
+    "encode": 0.0,
+    "state_prep": 0.0,
+    "quantum": 0.0,
+    "shots": 0.0,
+    "mitigation_or_qec": 0.0,
+    "classical": 0.0,
+    "io": 0.0,
+    "units": "NORMALIZED_EXAMPLE_COST_REPLACE_FOR_REAL_PROJECT"
+  },
+  "classical_frontier": {
+    "comparators": [
+      "STRONG_CLASSICAL_BASELINE"
+    ],
+    "best_known_comparator": "NAME",
+    "same_task_comparator": true,
+    "same_information_access": true,
+    "dequantization_checked": true,
+    "tensor_network_checked": true,
+    "end_to_end_cost_included": true
+  },
+  "claim_boundaries": [
+    "SIMULATION DOES NOT ESTABLISH PRACTICAL ADVANTAGE"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "figure_id": "REPLACE",
+  "research_question": "REPLACE",
+  "data_source_sha256": "REPLACE",
+  "metric_registry_ids": [
+    "REPLACE"
+  ],
+  "scientific_message": "REPLACE",
+  "potential_confounders": [
+    "REPLACE"
+  ],
+  "visual_qa_state": "NOT_TESTED"
+}

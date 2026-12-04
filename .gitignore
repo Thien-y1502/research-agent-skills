@@ -1,0 +1,17 @@
+# Local optional privacy blocklist (never commit)
+.privacy_blocklist.local
+
+# Generated release archives
+dist/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

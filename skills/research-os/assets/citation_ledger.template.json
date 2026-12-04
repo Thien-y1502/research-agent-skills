@@ -1,0 +1,34 @@
+{
+  "project_id": "PROJECT_ID",
+  "policy": {
+    "venue_aligned_sourcing": true,
+    "preferred_source_types": ["PEER_REVIEWED_JOURNAL", "ARCHIVAL_TOP_CONFERENCE"],
+    "quartile_requires_live_verification": true
+  },
+  "references": [
+    {
+      "id": "R1",
+      "citekey": "Author2026",
+      "title": "TITLE",
+      "authors": ["AUTHOR"],
+      "year": 2026,
+      "venue": "VENUE",
+      "publication_type": "journal",
+      "doi": "10.1000/example",
+      "primary_source": true,
+      "metadata_status": "VERIFIED",
+      "semantic_status": "VERIFIED",
+      "quartile_claim": null,
+      "quartile_verification": null,
+      "claim_links": [
+        {
+          "claim_id": "C1",
+          "manuscript_location": "Introduction paragraph 2",
+          "supported_scope": "EXACT SCOPE SUPPORTED BY SOURCE",
+          "support_status": "VERIFIED",
+          "notes": "PRIMARY EVIDENCE"
+        }
+      ]
+    }
+  ]
+}

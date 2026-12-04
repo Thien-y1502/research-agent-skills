@@ -1,0 +1,19 @@
+{
+  "project_id": "REPLACE",
+  "metrics": [
+    {
+      "metric_id": "REPLACE",
+      "formula": "REPLACE",
+      "population": "REPLACE",
+      "conditioning": "REPLACE_NONE_IF_UNCONDITIONAL",
+      "numerator": "REPLACE_OR_none",
+      "denominator": "REPLACE_OR_none",
+      "unit": "REPLACE",
+      "orientation": "diagnostic",
+      "independent_unit": "REPLACE",
+      "aggregation": "REPLACE",
+      "undefined_policy": "UNDEFINED",
+      "data_source": "REPLACE_WITH_SOURCE_COLUMN"
+    }
+  ]
+}

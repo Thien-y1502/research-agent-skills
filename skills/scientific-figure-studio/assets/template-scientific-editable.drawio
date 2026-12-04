@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" agent="Scientific Figure Studio" type="device">
+  <diagram id="research-figure" name="Editable research figure template">
+    <mxGraphModel dx="960" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="420" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="input" value="" style="rounded=0;fillColor=#F5F8FA;strokeColor=#576978;strokeWidth=1.4;" vertex="1" parent="1"><mxGeometry x="60" y="155" width="230" height="145" as="geometry"/></mxCell>
+        <mxCell id="input-icon" value="" style="shape=ellipse;fillColor=#C5DFE7;strokeColor=#216A81;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="150" y="182" width="50" height="50" as="geometry"/></mxCell>
+        <mxCell id="input-title" value="Evidence" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233746;fontFamily=Arial;fontSize=20;align=center;" vertex="1" parent="1"><mxGeometry x="100" y="250" width="150" height="30" as="geometry"/></mxCell>
+        <mxCell id="mechanism" value="" style="rounded=0;fillColor=#ECF5F1;strokeColor=#35745A;strokeWidth=1.6;" vertex="1" parent="1"><mxGeometry x="385" y="155" width="230" height="145" as="geometry"/></mxCell>
+        <mxCell id="mechanism-icon" value="" style="shape=hexagon;fillColor=#BBDED0;strokeColor=#35745A;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="475" y="182" width="50" height="50" as="geometry"/></mxCell>
+        <mxCell id="mechanism-title" value="Mechanism" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233746;fontFamily=Arial;fontSize=20;align=center;" vertex="1" parent="1"><mxGeometry x="420" y="250" width="160" height="30" as="geometry"/></mxCell>
+        <mxCell id="output" value="" style="rounded=0;fillColor=#F5F8FA;strokeColor=#576978;strokeWidth=1.4;" vertex="1" parent="1"><mxGeometry x="710" y="155" width="230" height="145" as="geometry"/></mxCell>
+        <mxCell id="output-icon" value="" style="shape=ellipse;fillColor=#C5DFE7;strokeColor=#216A81;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="800" y="182" width="50" height="50" as="geometry"/></mxCell>
+        <mxCell id="output-title" value="Verified outcome" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233746;fontFamily=Arial;fontSize=20;align=center;" vertex="1" parent="1"><mxGeometry x="745" y="250" width="160" height="30" as="geometry"/></mxCell>
+        <mxCell id="edge-evidence-to-mechanism" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#576978;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="input" target="mechanism"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge-mechanism-to-outcome" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#576978;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="mechanism" target="output"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

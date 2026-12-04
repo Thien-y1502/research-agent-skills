@@ -1,0 +1,20 @@
+{
+  "project_id": "REPLACE",
+  "issues": [
+    {
+      "issue_id": "R1-M1",
+      "source_kind": "INTERNAL_REVIEW",
+      "source_reference": "REPLACE",
+      "exact_location": "REPLACE",
+      "root_cause": "REPLACE",
+      "scientific_impact": "REPLACE",
+      "required_evidence": "REPLACE",
+      "response_or_fix": "REPLACE",
+      "affected_artifacts": [
+        "REPLACE"
+      ],
+      "verification_state": "NOT_TESTED",
+      "verification_evidence": null
+    }
+  ]
+}

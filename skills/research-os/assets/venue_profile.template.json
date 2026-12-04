@@ -1,0 +1,17 @@
+{
+  "project_id": "PROJECT_ID",
+  "target_venue": "TARGET VENUE",
+  "article_type": "ARTICLE TYPE",
+  "official_guidelines_source": "OFFICIAL URL OR DOCUMENT",
+  "guidelines_verified_date": "YYYY-MM-DD",
+  "template_source": "OFFICIAL TEMPLATE",
+  "page_limit": null,
+  "page_limit_user_supplied": false,
+  "reference_style": "STYLE",
+  "anonymity": "POLICY",
+  "appendix_allowed_by_venue": false,
+  "supplement_allowed_by_venue": false,
+  "ai_policy_checked": true,
+  "data_code_policy_checked": true,
+  "conflicts_or_open_questions": []
+}

@@ -1,0 +1,29 @@
+{
+  "name": "research-agent-skills",
+  "owner": {
+    "name": "BuiPhiHung_AlbusPotter",
+    "email": "phihungktsx@gmail.com"
+  },
+  "metadata": {
+    "description": "Neutral, evidence-first research, manuscript writing, peer-review, and scientific figure skills for Codex CLI and Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "research-agent-skills",
+      "description": "Modular scientific research, academic paper writing, peer-review rebuttal, and reproducible figure studio skills.",
+      "version": "1.0.0",
+      "author": {
+        "name": "BuiPhiHung_AlbusPotter",
+        "email": "phihungktsx@gmail.com"
+      },
+      "source": "./",
+      "skills": [
+        "./skills/research-os-core",
+        "./skills/research-os",
+        "./skills/paper-writing-os",
+        "./skills/scientific-figure-studio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "PROJECT_ID",
+  "code_version": "COMMIT_OR_ARCHIVE_HASH",
+  "environment": {"python": "VERSION", "dependencies": "LOCK_OR_FREEZE"},
+  "hardware": {"accelerator": "GPU_OR_CPU", "details": "DETAILS"},
+  "datasets": [{"name": "DATASET", "version": "VERSION", "split_hash": "HASH"}],
+  "configs": ["CONFIG_PATH"],
+  "seeds": [1, 2, 3],
+  "raw_results": ["PATH"],
+  "processed_results": ["PATH"],
+  "figure_table_generation": ["SCRIPT_OR_NOTEBOOK_PATH"],
+  "known_failures": [],
+  "secrets_removed": true,
+  "personal_paths_removed": true,
+  "license_status": "CHECKED"
+}

@@ -1,0 +1,36 @@
+{
+  "project_id": "PROJECT_ID",
+  "novelty_state": "SURVIVES_DOCUMENTED_SEARCH_BOUNDARY",
+  "candidate_contribution": "TECHNICAL CONTRIBUTION",
+  "technical_obstruction": "WHY PRIOR METHODS ARE INSUFFICIENT",
+  "new_technical_object": "OBJECT",
+  "mechanism": "MECHANISM",
+  "algorithmic_consequence": "CONSEQUENCE",
+  "gap_types": [
+    "representation_gap"
+  ],
+  "closest_work_ids": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "collision_searches": [
+    {
+      "type": "exact",
+      "query": "QUERY",
+      "outcome": "NO_MATERIAL_EQUIVALENT_FOUND"
+    },
+    {
+      "type": "mathematical_equivalence",
+      "query": "QUERY",
+      "outcome": "NO_MATERIAL_EQUIVALENT_FOUND"
+    }
+  ],
+  "reviewer2_attack": [
+    "STRONGEST OBJECTION"
+  ],
+  "surviving_differentiator": "FACTUAL TECHNICAL DIFFERENCE",
+  "documented_search_boundary": "SEE LITERATURE LEDGER",
+  "unresolved_collision_risks": [],
+  "decision": "SURVIVES_DOCUMENTED_SEARCH_BOUNDARY"
+}

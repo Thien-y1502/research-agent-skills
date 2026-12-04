@@ -1,0 +1,19 @@
+{
+  "project_id": "PROJECT_ID",
+  "iterations": [
+    {
+      "id": "EXP-V1_TO_V2",
+      "trigger": "SCIENTIFIC_FAILURE_OR_BUG",
+      "evidence_examined": ["DEVELOPMENT_RESULT"],
+      "final_test_examined": false,
+      "diagnosis": "ROOT_CAUSE",
+      "change": "MATERIAL_CHANGE",
+      "scientific_justification": "WHY_CHANGE_ADDRESSES_DIAGNOSIS",
+      "seeds_removed": [],
+      "metrics_removed": [],
+      "previous_test_demoted_to_development": false,
+      "independent_confirmation_plan": "NOT_REQUIRED_OR_PLAN",
+      "decision": "CONTINUE"
+    }
+  ]
+}

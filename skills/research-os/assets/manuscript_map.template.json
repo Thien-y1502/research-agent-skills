@@ -1,0 +1,14 @@
+{
+  "project_id": "PROJECT_ID",
+  "central_question": "CENTRAL RESEARCH QUESTION",
+  "argument_chain": ["PROBLEM", "GAP", "METHOD", "THEORY", "EXPERIMENT", "EVIDENCE", "CONCLUSION"],
+  "contributions": [
+    {"id": "CONTRIB1", "claim_id": "C1", "section": "METHOD", "evidence_refs": ["RQ1", "FIG1"]}
+  ],
+  "section_claims": {
+    "abstract": ["C1"],
+    "introduction": ["C1"],
+    "results": ["C1"],
+    "conclusion": ["C1"]
+  }
+}

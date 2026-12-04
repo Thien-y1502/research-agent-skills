@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "research-agent-skills: Neutral Evidence-First Research, Writing, and Scientific Figure Skills"
+message: "If you use these skills or validation scripts in your research workflow, please cite this repository."
+type: software
+authors:
+  - alias: BuiPhiHung_AlbusPotter
+    email: phihungktsx@gmail.com
+repository-code: "https://github.com/Thien-y1502/research-agent-skills"
+url: "https://github.com/Thien-y1502/research-agent-skills"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords:
+  - research-agents
+  - scientific-writing
+  - peer-review
+  - reproducibility
+  - scientific-figures
+  - codex-skills
+  - claude-skills

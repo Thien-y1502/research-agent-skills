@@ -1,0 +1,14 @@
+{
+  "project_id": "REPLACE",
+  "comparisons": [
+    {
+      "csv": "REPLACE_RELATIVE_CSV",
+      "column": "REPLACE_METRIC",
+      "filters": {},
+      "aggregation": "mean",
+      "expected_rows": null,
+      "reported_value": null,
+      "absolute_tolerance": 1e-08
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "figure-manifest/v1",
+  "project": {
+    "title": "",
+    "target_venue": "",
+    "venue_guide_url": "",
+    "experiment_frozen": false,
+    "notes": ""
+  },
+  "figures": [],
+  "decision_log": []
+}

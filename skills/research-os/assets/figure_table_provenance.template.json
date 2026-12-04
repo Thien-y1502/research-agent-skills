@@ -1,0 +1,28 @@
+{
+  "project_id": "PROJECT_ID",
+  "artifacts": [
+    {
+      "id": "FIG1",
+      "type": "figure",
+      "filename": "fig01.pdf",
+      "scientific_question": "RQ1",
+      "claim_ids": [
+        "C1"
+      ],
+      "source_files": [
+        "processed_results/main.csv"
+      ],
+      "filters": "NONE",
+      "aggregation": "MEAN_BY_SEED",
+      "statistical_unit": "SEED",
+      "uncertainty": "95% CI",
+      "generator": "plot_main.py",
+      "interpretation_limit": "SCOPED LIMITATION",
+      "latex_label": "fig:main",
+      "caption_scope": "EXAMPLE CAPTION SCOPE; REPLACE WITH SCIENTIFIC SETTING",
+      "source_hashes": {
+        "processed_results/main.csv": "SHA256_REPLACE"
+      }
+    }
+  ]
+}

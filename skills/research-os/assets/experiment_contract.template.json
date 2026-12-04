@@ -1,0 +1,79 @@
+{
+  "experiment_id": "EXP_ID",
+  "scientific_version": "1",
+  "frozen_before_final_test": true,
+  "freeze_timestamp": "YYYY-MM-DD",
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "question": "FALSIFIABLE RESEARCH QUESTION",
+      "claim_ids": ["C1"],
+      "supporting_result": "EXPECTED OBSERVABLE",
+      "falsifier": "RESULT THAT WOULD CONTRADICT THE CLAIM"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "DATASET",
+      "version": "VERSION",
+      "provenance": "SOURCE",
+      "license": "LICENSE",
+      "population_or_system": "POPULATION",
+      "statistical_unit": "INDEPENDENT_UNIT",
+      "split_policy": "DESCRIPTION",
+      "split_hash": "HASH_OR_TBD_BEFORE_EXECUTION",
+      "leakage_checks": ["CHECK"],
+      "known_biases": ["BIAS_OR_NONE"]
+    }
+  ],
+  "method": {
+    "name": "PROPOSED_METHOD",
+    "scientific_identity": "METHOD_VERSION_HASH_OR_DESCRIPTION",
+    "config": {},
+    "information_access": "ACCESS_MODEL"
+  },
+  "baselines": [
+    {
+      "name": "BASELINE",
+      "role": "closest",
+      "source": "PRIMARY_REFERENCE_OR_STANDARD",
+      "tuning_budget": "DESCRIPTION",
+      "compute_budget": "DESCRIPTION",
+      "information_access": "ACCESS_MODEL",
+      "fairness_notes": "WHY COMPARABLE"
+    }
+  ],
+  "metrics": {
+    "primary": ["PRIMARY_METRIC"],
+    "secondary": ["SECONDARY_METRIC"],
+    "exploratory": [],
+    "direction": {"PRIMARY_METRIC": "higher_is_better"}
+  },
+  "statistical_unit": "INDEPENDENT_UNIT",
+  "replication_plan": {
+    "seeds_or_repetitions": [1, 2, 3, 4, 5],
+    "paired_across_methods": true,
+    "justification": "PRECISION_OR_VARIABILITY_RATIONALE"
+  },
+  "statistical_plan": {
+    "estimand": "PRIMARY_ESTIMAND",
+    "uncertainty": "95% CI OR JUSTIFIED ALTERNATIVE",
+    "tests": ["TEST_OR_NONE"],
+    "effect_sizes": ["EFFECT_SIZE"],
+    "multiplicity": "PLAN",
+    "resampling_unit": "INDEPENDENT_UNIT"
+  },
+  "ablations": [
+    {"id": "ABL1", "component": "COMPONENT", "control": "MATCHED_CONTROL", "mechanism_claim": "CLAIM_ID"}
+  ],
+  "negative_controls": ["NEGATIVE_CONTROL_1"],
+  "robustness": [
+    {"id": "ROB1", "shift_or_perturbation": "SHIFT", "severity_values": [0, 1], "claim_id": "C1"}
+  ],
+  "cost_measurements": ["wall_clock", "peak_memory", "model_calls"],
+  "falsifiers": ["RESULT THAT WOULD CONTRADICT A CORE CLAIM"],
+  "success_failure_rules": ["SCIENTIFIC DECISION RULE"],
+  "claim_map": {"C1": ["RQ1"]},
+  "test_set_reuse_policy": "NO MATERIAL REDESIGN AFTER FINAL TEST WITHOUT INDEPENDENT CONFIRMATION",
+  "deviations_require_log": true
+}

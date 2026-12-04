@@ -1,0 +1,40 @@
+{
+  "project_id": "PROJECT_ID",
+  "experiment_id": "EXP_ID",
+  "contract_hash": "HASH",
+  "package_integrity": {
+    "complete": true,
+    "config_match": true,
+    "split_match": true,
+    "required_runs_complete": true,
+    "exceptions_reviewed": true,
+    "nan_inf_reviewed": true
+  },
+  "deviations": [],
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "claim_ids": ["C1"],
+      "status": "PASS",
+      "proposed_summary": "ESTIMATE_WITH_UNCERTAINTY",
+      "strongest_baseline": "BASELINE",
+      "comparison_delta": "DELTA",
+      "confidence_interval": "95% CI",
+      "statistical_test": "TEST",
+      "effect_size": "EFFECT",
+      "falsifier_triggered": false,
+      "mechanism_evidence": ["ABL1"],
+      "robustness_evidence": ["ROB1"],
+      "cost_evidence": ["COST1"],
+      "negative_or_null_findings": [],
+      "scope_limit": "SCOPED LIMITATION"
+    }
+  ],
+  "theory_experiment_alignment": "PASS",
+  "baseline_fairness": "PASS",
+  "statistical_validity": "PASS",
+  "reproducibility": "PASS",
+  "final_test_influenced_redesign": false,
+  "confirmation_evidence": "NOT_REQUIRED",
+  "overall_status": "PASS"
+}

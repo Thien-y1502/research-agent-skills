@@ -1,0 +1,47 @@
+{
+  "project_id": "PROJECT_ID",
+  "datasets": [
+    {
+      "id": "D1",
+      "name": "DATASET",
+      "version": "VERSION",
+      "source": "PRIMARY_SOURCE_OR_REPOSITORY",
+      "license": "LICENSE_STATUS",
+      "population_or_system": "TARGET_POPULATION_OR_SYSTEM",
+      "observation_unit": "ROW_MEANING",
+      "independent_statistical_unit": "SUBJECT_ENTITY_ENVIRONMENT_OR_OTHER",
+      "target_definition": "TARGET_AND_UNITS",
+      "time_range": "TIME_RANGE_OR_NOT_APPLICABLE",
+      "preprocessing_fit_scope": "TRAIN_ONLY_WHERE_LEARNED",
+      "split": {
+        "policy": "TRAIN_VALIDATION_TEST_OR_OTHER",
+        "entity_grouping": "GROUPING_POLICY",
+        "temporal_ordering": "POLICY_OR_NOT_APPLICABLE",
+        "split_hash": "HASH_BEFORE_FINAL_EXECUTION",
+        "test_locked": true
+      },
+      "counts": {
+        "total": 1000,
+        "train": 700,
+        "validation": 150,
+        "test": 150,
+        "positive_by_split": {"train": 350, "validation": 75, "test": 75}
+      },
+      "leakage_audit": {
+        "train_test_overlap": "CHECKED_NONE",
+        "duplicate_near_duplicate": "CHECKED_NONE",
+        "entity_identity_overlap": "CHECKED_NONE",
+        "future_information": "NOT_APPLICABLE",
+        "target_derived_features": "CHECKED_NONE",
+        "global_preprocessing_fit": "CHECKED_NONE",
+        "selection_on_test": "CHECKED_NONE",
+        "other": []
+      },
+      "missingness": "DOCUMENTED",
+      "known_biases": ["BIAS_OR_NONE"],
+      "expected_shift": ["SHIFT_OR_NONE"],
+      "exclusions": ["EXCLUSION_RULE_OR_NONE"],
+      "provenance_verified": true
+    }
+  ]
+}

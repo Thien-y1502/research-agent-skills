@@ -1,0 +1,19 @@
+{
+  "project_id": "REPLACE",
+  "artifact_root": ".",
+  "reproducibility_level": "R1_INSPECTABLE",
+  "verification_state": "NOT_TESTED",
+  "artifacts": [
+    {
+      "path": "REPLACE_RELATIVE_FILE",
+      "sha256": "REPLACE_SHA256",
+      "role": "REPLACE"
+    }
+  ],
+  "execution_scope": "not_tested",
+  "execution_command": null,
+  "execution_environment": null,
+  "execution_log": null,
+  "verified_by": null,
+  "verification_timestamp": null
+}

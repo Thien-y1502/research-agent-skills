@@ -1,0 +1,23 @@
+{
+  "figure_id": "REPLACE_WITH_FIGURE_ID",
+  "research_question": "REPLACE_WITH_TESTABLE_RQ",
+  "scientific_message": "REPLACE_WITH_EVIDENCE_BOUNDED_MESSAGE",
+  "source_csv": "REPLACE_WITH_RELATIVE_PLOT_READY_CSV",
+  "source_sha256": "REPLACE_WITH_REAL_SHA256",
+  "data_level": "plot_ready",
+  "aggregation_description": "REPLACE_WITH_ACTUAL_PREPROCESSING_AND_AGGREGATION",
+  "venue_profile": "ieee_double",
+  "caption_en": "REPLACE_WITH_SELF_CONTAINED_ENGLISH_CAPTION",
+  "panels": [
+    {
+      "type": "line",
+      "x": "REPLACE_X_COLUMN",
+      "y": "REPLACE_Y_COLUMN",
+      "series": "REPLACE_SERIES_COLUMN",
+      "x_label": "REPLACE_X_LABEL_WITH_UNIT",
+      "y_label": "REPLACE_Y_LABEL_WITH_UNIT",
+      "scientific_role": "REPLACE_WITH_PANEL_QUESTION"
+    }
+  ],
+  "human_visual_qa": "NOT_TESTED"
+}

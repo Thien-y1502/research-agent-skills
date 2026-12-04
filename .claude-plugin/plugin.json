@@ -1,0 +1,26 @@
+{
+  "name": "research-agent-skills",
+  "version": "1.0.0",
+  "description": "Modular scientific research, academic paper writing, peer-review rebuttal, and reproducible figure studio skills.",
+  "author": {
+    "name": "BuiPhiHung_AlbusPotter",
+    "email": "phihungktsx@gmail.com"
+  },
+  "homepage": "https://github.com/Thien-y1502/research-agent-skills",
+  "repository": "https://github.com/Thien-y1502/research-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "academic-writing",
+    "peer-review",
+    "reproducibility",
+    "scientific-figures",
+    "agent-skills"
+  ],
+  "skills": [
+    "./skills/research-os-core",
+    "./skills/research-os",
+    "./skills/paper-writing-os",
+    "./skills/scientific-figure-studio"
+  ]
+}

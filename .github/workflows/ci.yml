@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install skill Python dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          for req in skills/*/requirements.txt; do
+            if [ -f "$req" ]; then
+              python3 -m pip install -r "$req"
+            fi
+          done
+
+      - name: Run privacy gate on working tree
+        run: python3 tools/privacy_gate.py --root skills --root shared --root tools
+
+      - name: Run privacy gate on git history
+        run: git log -p | python3 tools/privacy_gate.py
+
+      - name: Validate skills and Claude manifests
+        run: python3 tools/validate_skills.py
+
+      - name: Check shared file synchronization
+        run: python3 tools/sync_shared.py --check
+
+      - name: Run skill and root unit tests
+        run: |
+          if [ -d "tests" ]; then
+            python3 -B -m unittest discover -s tests -v
+          fi
+          for s in skills/*; do
+            if [ -d "$s/tests" ]; then
+              python3 -B -m unittest discover -s "$s/tests" -v
+            fi
+            if ls "$s"/scripts/test_*.py >/dev/null 2>&1; then
+              python3 -B -m unittest discover -s "$s/scripts" -p 'test_*.py' -v
+            fi
+          done
+
+      - name: Run research-os self_test
+        run: python3 skills/research-os/scripts/self_test.py
+
+      - name: Build and verify deterministic skill ZIPs
+        run: |
+          python3 tools/build_zips.py
+          python3 tools/build_zips.py --check

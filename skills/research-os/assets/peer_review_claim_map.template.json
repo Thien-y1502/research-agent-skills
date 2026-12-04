@@ -1,0 +1,14 @@
+{
+  "manuscript_id": "MANUSCRIPT_ID",
+  "claims": [
+    {
+      "id": "RC1",
+      "location": "Section 3, paragraph 2",
+      "text": "CLAIM",
+      "type": "methodological",
+      "claimed_support": ["Theorem 1", "Table 2"],
+      "review_status": "UNRESOLVED",
+      "concerns": ["CONCERN"]
+    }
+  ]
+}

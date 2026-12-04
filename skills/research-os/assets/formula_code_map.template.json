@@ -1,0 +1,21 @@
+{
+  "project_id": "PROJECT_ID",
+  "objects": [
+    {
+      "id": "F1",
+      "origin": "PROPOSED",
+      "equation_label": "eq:objective",
+      "scientific_role": "OBJECTIVE",
+      "assumptions": ["A1"],
+      "algorithm_step": "ALG1_STEP3",
+      "code_location": "module.py:function_name",
+      "inputs": ["x"],
+      "outputs": ["loss"],
+      "unit_or_range": "SCALAR",
+      "approximation_or_stabilization": "NONE",
+      "tests": ["test_formula_code_alignment"],
+      "experiment_refs": ["RQ1"],
+      "known_deviations": []
+    }
+  ]
+}

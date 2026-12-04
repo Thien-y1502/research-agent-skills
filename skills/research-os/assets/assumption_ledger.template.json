@@ -1,0 +1,16 @@
+{
+  "project_id": "PROJECT_ID",
+  "assumptions": [
+    {
+      "id": "A1",
+      "statement": "FORMAL ASSUMPTION",
+      "proof_role": ["THM1"],
+      "domain_meaning": "INTERPRETATION",
+      "testable": true,
+      "plausibility_evidence": "SOURCE_OR_EMPIRICAL_CHECK",
+      "violation_consequence": "WHAT FAILS",
+      "stress_test": "EXPERIMENT_OR_COUNTEREXAMPLE",
+      "relaxation_path": "POSSIBLE RELAXATION"
+    }
+  ]
+}

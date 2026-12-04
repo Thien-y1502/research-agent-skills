@@ -1,0 +1,21 @@
+{
+  "project_id": "PROJECT_ID",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SCOPED SCIENTIFIC CLAIM",
+      "type": "comparative",
+      "status": "SUPPORTED",
+      "scope": "EXPLICIT CONDITIONS/POPULATION/ASSUMPTIONS",
+      "assumptions": ["A1"],
+      "evidence": [
+        {"type": "experiment", "ref": "RQ1/main_result", "strength": "DIRECT"}
+      ],
+      "contradicting_evidence": [],
+      "uncertainty": "95% CI OR NOT_APPLICABLE",
+      "manuscript_allowed": true,
+      "allowed_sections": ["abstract", "introduction", "results", "conclusion"],
+      "stronger_prohibited_wording": ["UNIVERSAL OR CAUSAL OVERCLAIM"]
+    }
+  ]
+}

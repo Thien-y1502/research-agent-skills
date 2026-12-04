@@ -1,0 +1,13 @@
+interface:
+  display_name: Research OS
+  short_description: End-to-end adversarial scientific research, experimental design,
+    reproducibility auditing, and peer review.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

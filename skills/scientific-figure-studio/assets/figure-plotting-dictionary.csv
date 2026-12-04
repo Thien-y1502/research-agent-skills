@@ -1,0 +1,2 @@
+column_name,data_type,physical_unit,semantic_role,independent_unit,missing_encoding,source_file,transformation,verification_status
+[YOUR_COLUMN],[text-or-number],[unit],[axis-label-or-id],[e.g.-run-id],[NA],[real-file],[none],NOT_TESTED

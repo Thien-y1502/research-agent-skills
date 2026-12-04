@@ -1,0 +1,15 @@
+{
+  "project_id": "REPLACE",
+  "review_round": "REPLACE",
+  "issue_ledger_file": "reviewer_issue_ledger.json",
+  "version_before": "REPLACE",
+  "version_after": "REPLACE",
+  "source_evidence": "REPLACE",
+  "independent_reinspection": "NOT_TESTED",
+  "numeric_reconciliation": "NOT_TESTED",
+  "figure_reinspection": "NOT_TESTED",
+  "full_clean_execution": "NOT_TESTED",
+  "unresolved": [
+    "REPLACE"
+  ]
+}

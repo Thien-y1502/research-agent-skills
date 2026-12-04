@@ -1,0 +1,10 @@
+interface:
+  display_name: "Research OS Core"
+  short_description: "Core scientific research governance, conflict resolution, and task routing for rigorous academic workflows."
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: false

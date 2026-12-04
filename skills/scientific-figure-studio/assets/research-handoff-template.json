@@ -1,0 +1,46 @@
+{
+  "schema_version": "research-handoff/v1",
+  "project": {
+    "title": "",
+    "domain": "",
+    "article_type": "research-article",
+    "target_venue": "",
+    "constraints": []
+  },
+  "research_question": {
+    "text": "",
+    "system": "",
+    "objective": "",
+    "scope": ""
+  },
+  "spine": {
+    "problem_gap": "",
+    "technical_obstruction": "",
+    "technical_object": "",
+    "method": "",
+    "guarantee_or_testable_property": "",
+    "experiment": "",
+    "bounded_conclusion": ""
+  },
+  "closest_works": [],
+  "evidence": [],
+  "claims": [],
+  "theory": {
+    "assumptions": [],
+    "propositions": [],
+    "algorithm_alignment": "NOT_TESTED"
+  },
+  "experiment": {
+    "frozen": false,
+    "protocol_version": "",
+    "independent_unit": "",
+    "splits": "",
+    "comparators": [],
+    "metrics": [],
+    "result_sources": [],
+    "authorized_changes": []
+  },
+  "figures": [],
+  "open_issues": [],
+  "decision_log": []
+}

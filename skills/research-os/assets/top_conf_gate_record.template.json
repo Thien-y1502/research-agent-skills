@@ -1,0 +1,50 @@
+{
+  "schema_version": "q1-topconf-gate/v1",
+  "venue": {
+    "name": "UNRESOLVED",
+    "year": "UNRESOLVED",
+    "track": "UNRESOLVED",
+    "contribution_type": "UNRESOLVED",
+    "official_policy_url": "UNRESOLVED",
+    "policy_verified_on": "NOT_TESTED"
+  },
+  "study": {
+    "research_question": "UNRESOLVED",
+    "target_audience": "UNRESOLVED",
+    "central_claim": "UNRESOLVED",
+    "closest_prior_work": [],
+    "technical_obstruction": "UNRESOLVED",
+    "new_object_or_insight": "UNRESOLVED",
+    "mechanism": "UNRESOLVED",
+    "distinguishing_prediction": "UNRESOLVED",
+    "kill_or_pivot_condition": "UNRESOLVED",
+    "high_impact_value_hypothesis": "UNVERIFIED"
+  },
+  "gates": {
+    "G1_problem": "NOT_TESTED",
+    "G2_prior_art": "NOT_TESTED",
+    "G3_mechanism": "NOT_TESTED",
+    "G4_theory_if_claimed": "NOT_TESTED",
+    "G5_evidence_plan": "NOT_TESTED",
+    "G6_evidence_inspected": "NOT_TESTED",
+    "G7_adversarial_decision": "NOT_TESTED",
+    "G8_venue_submission": "NOT_TESTED"
+  },
+  "criterion_findings": {
+    "originality": {"status": "NOT_TESTED", "basis": "UNRESOLVED"},
+    "significance": {"status": "NOT_TESTED", "basis": "UNRESOLVED"},
+    "soundness": {"status": "NOT_TESTED", "basis": "UNRESOLVED"},
+    "clarity": {"status": "NOT_TESTED", "basis": "UNRESOLVED"}
+  },
+  "decision_changing_concerns": [],
+  "review_sources": [],
+  "judgments": {
+    "scientifically_credible": "UNRESOLVED",
+    "venue_competitive": "UNRESOLVED",
+    "high_impact_potential": "UNRESOLVED"
+  },
+  "blocking_issues": [],
+  "residual_uncertainty": [],
+  "recommended_next_action": "UNRESOLVED",
+  "note": "A structural PASS is not acceptance probability, scientific proof, or an external editorial decision."
+}

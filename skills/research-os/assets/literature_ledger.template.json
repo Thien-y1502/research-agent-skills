@@ -1,0 +1,106 @@
+{
+  "project_id": "PROJECT_ID",
+  "search_boundary": {
+    "date_started": "YYYY-MM-DD",
+    "last_refreshed": "YYYY-MM-DD",
+    "sources": [
+      "SOURCE_OR_DATABASE"
+    ],
+    "date_range": "FOUNDATIONS_PLUS_RECENT",
+    "query_families": [
+      "PROBLEM",
+      "METHOD",
+      "OBJECTIVE",
+      "ASSUMPTION",
+      "SYNONYM"
+    ],
+    "forward_backward_snowballing": true,
+    "unresolved_access_gaps": []
+  },
+  "papers": [
+    {
+      "id": "P1",
+      "title": "EXAMPLE CLOSEST JOURNAL ARTICLE 1 - REPLACE",
+      "year": 2026,
+      "venue": "JOURNAL",
+      "publication_type": "journal",
+      "doi": "10.1000/example1",
+      "primary_source": true,
+      "closest_work": true,
+      "problem": "PROBLEM",
+      "assumptions": [
+        "ASSUMPTION"
+      ],
+      "technical_object": "OBJECT_1",
+      "method": "METHOD_1",
+      "guarantee": "GUARANTEE_OR_NONE",
+      "evaluation": "EVALUATION",
+      "limitations": [
+        "LIMITATION_1"
+      ],
+      "claims_supported": [
+        "CLAIM_ID"
+      ],
+      "claims_not_supported": [
+        "OVERCLAIM_TO_AVOID"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "P2",
+      "title": "EXAMPLE CLOSEST JOURNAL ARTICLE 2 - REPLACE",
+      "year": 2026,
+      "venue": "JOURNAL",
+      "publication_type": "journal",
+      "doi": "10.1000/example2",
+      "primary_source": true,
+      "closest_work": true,
+      "problem": "PROBLEM",
+      "assumptions": [
+        "ASSUMPTION"
+      ],
+      "technical_object": "OBJECT_2",
+      "method": "METHOD_2",
+      "guarantee": "GUARANTEE_OR_NONE",
+      "evaluation": "EVALUATION",
+      "limitations": [
+        "LIMITATION_2"
+      ],
+      "claims_supported": [
+        "CLAIM_ID"
+      ],
+      "claims_not_supported": [
+        "OVERCLAIM_TO_AVOID"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "P3",
+      "title": "EXAMPLE CLOSEST JOURNAL ARTICLE 3 - REPLACE",
+      "year": 2026,
+      "venue": "JOURNAL",
+      "publication_type": "journal",
+      "doi": "10.1000/example3",
+      "primary_source": true,
+      "closest_work": true,
+      "problem": "PROBLEM",
+      "assumptions": [
+        "ASSUMPTION"
+      ],
+      "technical_object": "OBJECT_3",
+      "method": "METHOD_3",
+      "guarantee": "GUARANTEE_OR_NONE",
+      "evaluation": "EVALUATION",
+      "limitations": [
+        "LIMITATION_3"
+      ],
+      "claims_supported": [
+        "CLAIM_ID"
+      ],
+      "claims_not_supported": [
+        "OVERCLAIM_TO_AVOID"
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ]
+}
