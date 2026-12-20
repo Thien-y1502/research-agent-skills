@@ -15,6 +15,19 @@ All skills follow the **current official target venue template, style guide, and
 
 > **Release Scope Note:** Only the four skills listed above are published in `v1.0.0`. A fifth prose-editing module (`scientific-paper-humanizer`) is held out of `v1.0.0` pending upstream source-overlap verification and is not included in `skills/`, `dist/`, or plugin manifests.
 
+## Tool-Powered Managed Edition (Agensi.io)
+
+This GitHub repository remains **100% free, offline-first, and open-source** (`MIT` / `CC BY 4.0`). If you prefer a ready-to-run edition wired directly into live web/academic search, DOI verification, and visual QA without configuring external API keys yourself, the managed Agensi edition is live:
+
+| Agensi Listing | Tier | Link |
+|---|---|---|
+| **Research OS Core** | Free | <https://www.agensi.io/skills/research-os-core> |
+| **Live Literature & Novelty Falsification OS** | Pro (`$19`) | <https://www.agensi.io/skills/live-literature-novelty-falsification-os> |
+| **Scientific Figure Studio Pro** | Pro (`$15`) | <https://www.agensi.io/skills/scientific-figure-studio-pro> |
+| **Evidence-First Manuscript & 12-Lens Red-Team OS** | Pro (`$24`) | <https://www.agensi.io/skills/evidence-first-manuscript-12-lens-red-team-os> |
+
+> *Complete Pro Bundle (`$39` — saving `$19` vs. individual listings) coming soon on Agensi.*
+
 ## Repository Layout
 
 ```text
