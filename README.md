@@ -25,8 +25,7 @@ This GitHub repository remains **100% free, offline-first, and open-source** (`M
 | **Live Literature & Novelty Falsification OS** | Pro (`$19`) | <https://www.agensi.io/skills/live-literature-novelty-falsification-os> |
 | **Scientific Figure Studio Pro** | Pro (`$15`) | <https://www.agensi.io/skills/scientific-figure-studio-pro> |
 | **Evidence-First Manuscript & 12-Lens Red-Team OS** | Pro (`$24`) | <https://www.agensi.io/skills/evidence-first-manuscript-12-lens-red-team-os> |
-
-> *Complete Pro Bundle (`$39` — saving `$19` vs. individual listings) coming soon on Agensi.*
+| **Complete Research OS Pro Bundle** | Bundle (`$39`, save `$19`) | <https://www.agensi.io/skills/complete-research-os-pro-bundle> |
 
 ## Repository Layout
 
